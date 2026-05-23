@@ -1,2 +1,12 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Unity generated files
+*.meta linguist-generated=true
+
+# Ignore package cache
+Packages/** linguist-vendored
+Library/** linguist-vendored
+Logs/** linguist-vendored
+Temp/** linguist-vendored
+obj/** linguist-vendored
+
+# Force C# detection priority
+*.cs linguist-language=C#
